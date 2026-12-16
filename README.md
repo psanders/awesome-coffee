@@ -40,6 +40,7 @@ A curated **and opinionated** list of resources for tech professionals, with the
 - [Setting the Stage for Sounder Sleep](https://www.health.harvard.edu/staying-healthy/setting-the-stage-for-sounder-sleep)
 - [Sleep Calculator](https://sleepcalculator.com/)
 - [Coffee and Sleep: The Caffeine Cutoff Window (CoffeeStudies)](https://coffeestudies.com/caffeine-health/coffee-and-sleep)
+- [Daily Hydration & 90-Minute Sleep Cycle Planner (Health Vietnam)](https://github.com/healthvietnam/healthvietnam.com/blob/main/locales/en/calculators/sleep.md)
 
 ## Time Management
 
