@@ -40,6 +40,7 @@ A curated **and opinionated** list of resources for tech professionals, with the
 - [Setting the Stage for Sounder Sleep](https://www.health.harvard.edu/staying-healthy/setting-the-stage-for-sounder-sleep)
 - [Sleep Calculator](https://sleepcalculator.com/)
 - [Coffee and Sleep: The Caffeine Cutoff Window (CoffeeStudies)](https://coffeestudies.com/caffeine-health/coffee-and-sleep)
+- [21-Day Coffee-to-Matcha Caffeine Taper Tracker & Switch Planner (CC BY 4.0 printable PDF + USDA/MEXT caffeine CSV)](https://github.com/carrabre/coffee-to-matcha-21-day-taper)
 
 ## Time Management
 
