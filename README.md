@@ -33,6 +33,7 @@ A curated **and opinionated** list of resources for tech professionals, with the
 
 - [Circadian rhythm](https://www.nigms.nih.gov/education/fact-sheets/Pages/circadian-rhythms.aspx)
 - [Sleep Regulation with Melatonin (MIT article)](https://news.mit.edu/2005/melatonin)
+- [HackedSelf](https://hackedself.com/sleep/magnesium-for-sleep-protocol/) - Magnesium for sleep guide that starts with a deficiency audit: which forms match which jobs, elemental-milligram dosing, and a two-week tracker window that says when to stop.
 - [Blue Light has a Dark Side (Harvard article)](https://www.health.harvard.edu/staying-healthy/blue-light-has-a-dark-side)
 - [Blue Blockers Glasses (Amazon)](https://www.amazon.com/blue-blocker-glasses/s?k=blue+blocker+glasses)
 - [Track your Sleep](https://ouraring.com/)
