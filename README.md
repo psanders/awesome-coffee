@@ -59,6 +59,7 @@ A curated **and opinionated** list of resources for tech professionals, with the
 - [The Power of a Decision Journal](https://hackernoon.com/know-thyself-the-power-of-a-decision-journal-abf00c22b05d)
 - [Mood Journal Is Good For Your Mental Health](https://www.lifehack.org/875824/mood-journal)
 - [Time Journal (Amazon)](https://www.amazon.com/dp/B07X3XV7J7)
+- [DailyVox, a free voice journal for iPhone and Android](https://getdailyvox.com/?utm_source=awesome-coffee&utm_medium=listing)
 
 ## Collaboration
 
